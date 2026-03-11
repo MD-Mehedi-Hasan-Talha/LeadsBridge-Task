@@ -1,0 +1,47 @@
+# Layout structure
+- Navbar
+    - logo
+    - navlinks
+- Hero Section
+    - slogan text
+    - title
+    - contact button
+- Statistics Section
+    - title
+    - stats cards
+- Problem Section
+    - title
+    - description
+    - contact button
+- Why Choose Section
+    - main description
+        - title
+        - info grid
+        - contact button
+    - design side
+- Features Section
+    - title
+    - info grid
+- Our Approach
+    - image side
+    - description side
+        - title
+        - 2 accordion type description
+- Problems Grid
+    - title
+    - info grid
+    - contact button
+- How We Help
+    - title
+    - info grid
+    - contact button
+- Booking Section
+    - title
+    - calendly calender
+    - bottom part
+- Footer
+    - main footer
+        - logo and description
+        - links
+        - contact
+    - copyright section
